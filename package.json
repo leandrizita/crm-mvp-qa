@@ -1,0 +1,12 @@
+{
+  "name": "crm-mvp-qa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/api/contacts.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": { "@playwright/test": "1.55.0" },
+  "engines": { "node": ">=20" }
+}
